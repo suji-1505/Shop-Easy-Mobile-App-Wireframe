@@ -25,3 +25,15 @@ Home → Shop → Product Details → Add to Cart → Proceed to Checkout → Pl
 
 ## Project Outcome
 Designed a complete mobile shopping user flow with simple navigation and a user-friendly interface.
+
+## User Research and Design Thinking
+
+The design focuses on understanding users' basic needs while shopping online. The application provides simple navigation, easy product browsing, cart management, and a smooth checkout experience.
+
+## User Flow
+
+Home Screen → Shop → Product Details → Add to Cart → Checkout → Order Confirmation → Order Details.
+
+## Expected Outcome
+
+Created low-fidelity mobile app wireframes that demonstrate user navigation, screen planning, and a complete online shopping journey using Figma.
